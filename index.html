@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Мария Шеко — персональные видеопоздравления для детей и взрослых на любой праздник">
+  <title>Мария Шеко — Видеопоздравления</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Мария <span>Шеко</span></a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#pricing">Стоимость</a></li>
+        <li><a href="#portfolio">Примеры</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#contacts" class="nav-cta">Связаться</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content container">
+        <div class="hero-badge">✨ Персональные видеопоздравления</div>
+        <h1 class="hero-title">
+          Мария Шеко — видеопоздравления,<br>
+          <span class="gradient-text">которые дарят эмоции</span>
+        </h1>
+        <p class="hero-subtitle">
+          Создаю индивидуальные видеопоздравления для детей и взрослых на любой праздник
+        </p>
+        <a href="#contacts" class="btn btn-primary">
+          <span>Заказать поздравление</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">поздравлений</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">индивидуальный подход</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">от 72ч</span>
+            <span class="stat-label">срок изготовления</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <a href="#about" aria-label="Прокрутить вниз">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <div class="about-image-frame">
+              <div class="about-photo-wrap">
+                <img src="images/maria.png" alt="Мария Шеко — создатель видеопоздравлений" class="about-photo" width="400" height="400" loading="lazy">
+              </div>
+              <div class="about-decor about-decor-1">🎬</div>
+              <div class="about-decor about-decor-2">🎉</div>
+              <div class="about-decor about-decor-3">💜</div>
+            </div>
+          </div>
+          <div class="about-content">
+            <span class="section-tag">Обо мне</span>
+            <h2 class="section-title">Привет! Меня зовут <span class="highlight">Мария</span></h2>
+            <p class="about-text">
+              Я создаю душевные видеопоздравления на дни рождения, юбилеи, свадьбы, выпускные и другие праздники.
+            </p>
+            <p class="about-text">
+              Каждое поздравление делается <strong>индивидуально</strong> с учётом пожеланий заказчика — от сценария до финального монтажа. Ваши близкие получат не просто видео, а настоящий подарок, полный тепла и радости.
+            </p>
+            <p class="timing-note">
+              <span class="timing-note-icon" aria-hidden="true">⏱</span>
+              Срок изготовления видеопоздравления начинается <strong>от 72 часов</strong> и зависит от сложности заказа, количества материалов и текущей загруженности.
+            </p>
+            <ul class="about-features">
+              <li>
+                <span class="feature-icon">🎂</span>
+                Дни рождения и юбилеи
+              </li>
+              <li>
+                <span class="feature-icon">💍</span>
+                Свадьбы и годовщины
+              </li>
+              <li>
+                <span class="feature-icon">🎓</span>
+                Выпускные и торжества
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Услуги</span>
+          <h2 class="section-title">Что я создаю для вас</h2>
+          <p class="section-desc">Выберите формат поздравления — я воплощу вашу идею в яркое видео</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">🧸</div>
+            <h3>Детские видеопоздравления</h3>
+            <p>Волшебные поздравления с любимыми героями, которые заставят ребёнка улыбнуться и поверить в чудо</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🌟</div>
+            <h3>Поздравления для взрослых</h3>
+            <p>Стильные и трогательные видео для друзей, коллег и близких — с юмором или от всего сердца</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🎊</div>
+            <h3>Юбилеи</h3>
+            <p>Торжественные поздравления к круглым датам с историей жизни, фотографиями и тёплыми словами</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">💒</div>
+            <h3>Свадебные поздравления</h3>
+            <p>Романтичные видео для молодожёнов — от друзей, родных или в стиле кинотрейлера</p>
+          </article>
+          <article class="service-card service-card-wide">
+            <div class="service-icon">🧚</div>
+            <h3>Поздравления от сказочных персонажей</h3>
+            <p>Дед Мороз, Снегурочка, феи, супергерои и другие персонажи обратятся к имениннику лично</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Тарифы</span>
+          <h2 class="section-title">Стоимость услуг</h2>
+          <p class="section-desc">Выберите формат видеопоздравления — от компактного ролика до премиальной семейной истории</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="pricing-card-header">
+              <span class="pricing-icon">🎬</span>
+              <h3>Мини</h3>
+            </div>
+            <ul class="pricing-features">
+              <li>до 5 минут</li>
+              <li>до 50 фотографий</li>
+            </ul>
+            <div class="pricing-price">
+              <span class="pricing-from">от</span>
+              <span class="pricing-amount">3 500 ₽</span>
+            </div>
+          </article>
+          <article class="pricing-card">
+            <div class="pricing-card-header">
+              <span class="pricing-icon">👨‍👩‍👧‍👦</span>
+              <h3>Семейный фильм</h3>
+            </div>
+            <ul class="pricing-features">
+              <li>до 15 минут</li>
+              <li>до 150 фотографий</li>
+              <li>музыкальное сопровождение</li>
+            </ul>
+            <div class="pricing-price">
+              <span class="pricing-from">от</span>
+              <span class="pricing-amount">7 500 ₽</span>
+            </div>
+          </article>
+          <article class="pricing-card">
+            <div class="pricing-card-header">
+              <span class="pricing-icon">📖</span>
+              <h3>История жизни</h3>
+            </div>
+            <ul class="pricing-features">
+              <li>до 30 минут</li>
+              <li>главы жизни</li>
+              <li>оживление фотографий</li>
+              <li>видеовставки</li>
+            </ul>
+            <div class="pricing-price">
+              <span class="pricing-from">от</span>
+              <span class="pricing-amount">15 000 ₽</span>
+            </div>
+          </article>
+          <article class="pricing-card pricing-card-premium">
+            <span class="pricing-badge">✨ Премиум</span>
+            <div class="pricing-card-header">
+              <span class="pricing-icon">👑</span>
+              <h3>Премиум</h3>
+            </div>
+            <ul class="pricing-features">
+              <li>индивидуальный сценарий</li>
+              <li>семейная история</li>
+              <li>песни</li>
+              <li>нейросети</li>
+              <li>оживление фотографий</li>
+              <li>видеогенерация</li>
+            </ul>
+            <div class="pricing-price">
+              <span class="pricing-from">от</span>
+              <span class="pricing-amount">25 000 ₽</span>
+            </div>
+          </article>
+        </div>
+        <p class="pricing-note">
+          Стоимость зависит от объёма материалов, сложности монтажа и дополнительных пожеланий. Точная цена рассчитывается индивидуально.
+        </p>
+        <div class="pricing-cta">
+          <a href="#contacts" class="btn btn-primary">
+            <span>Узнать стоимость</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Портфолио</span>
+          <h2 class="section-title">Примеры работ</h2>
+          <p class="section-desc">Здесь скоро появятся видео — а пока загляните в карточки</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <span class="portfolio-badge">Детское</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>День рождения Алисы, 5 лет</h3>
+              <p>Поздравление от феи с волшебным сюрпризом</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-thumb portfolio-thumb-2">
+              <div class="portfolio-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <span class="portfolio-badge">Юбилей</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Юбилей мамы, 50 лет</h3>
+              <p>Трогательное семейное видео с воспоминаниями</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-thumb portfolio-thumb-3">
+              <div class="portfolio-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <span class="portfolio-badge">Свадьба</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Свадебное поздравление</h3>
+              <p>Романтичное видео от друзей молодожёнов</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-thumb portfolio-thumb-4">
+              <div class="portfolio-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <span class="portfolio-badge">Новый год</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Новогоднее поздравление</h3>
+              <p>Дед Мороз с поздравлением для всей семьи</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Отзывы</span>
+          <h2 class="section-title">Что говорят клиенты</h2>
+          <p class="section-desc">Слова тех, кто уже подарил эмоции своим близким</p>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              «Заказывала поздравление для дочки на 7 лет — она была в восторге! Думала, что настоящая фея пришла к ней в комнату. Мария учла все пожелания, сделала быстро и очень красиво. Рекомендую!»
+            </p>
+            <footer class="review-author">
+              <div class="review-avatar">ЕК</div>
+              <div>
+                <cite>Елена К.</cite>
+                <span>Детское поздравление</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card review-card-featured">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              «Для юбилея отца заказал видео с семейными фотографиями и тёплыми словами. Папа плакал от радости — лучший подарок, который мы могли придумать. Мария — настоящий профессионал с душой!»
+            </p>
+            <footer class="review-author">
+              <div class="review-avatar">АМ</div>
+              <div>
+                <cite>Андрей М.</cite>
+                <span>Юбилейное поздравление</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              «Свадебное поздравление от друзей получилось как из кино! Все гости были в шоке, молодожёны до сих пор пересматривают. Спасибо за творческий подход и внимание к деталям.»
+            </p>
+            <footer class="review-author">
+              <div class="review-avatar">ОВ</div>
+              <div>
+                <cite>Ольга В.</cite>
+                <span>Свадебное поздравление</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="contacts-wrapper">
+          <div class="contacts-info">
+            <span class="section-tag">Контакты</span>
+            <h2 class="section-title">Готовы подарить эмоции?</h2>
+            <p class="contacts-desc">
+              Напишите мне в удобном мессенджере — обсудим идею, сроки и детали вашего персонального поздравления. Точный срок изготовления уточню после обсуждения заказа.
+            </p>
+            <div class="contacts-list">
+              <a href="https://wa.me/МОЙ_НОМЕР" class="contact-link contact-whatsapp" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-name">WhatsApp</span>
+                  <span class="contact-hint">Написать сообщение</span>
+                </div>
+              </a>
+              <a href="https://t.me/akula172004" class="contact-link contact-telegram" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-name">Telegram</span>
+                  <span class="contact-hint">Написать в Telegram</span>
+                </div>
+              </a>
+              <a href="https://vk.com/akula172004" class="contact-link contact-vk" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-name">ВКонтакте</span>
+                  <span class="contact-hint">Написать в VK</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="contacts-cta">
+            <div class="cta-card">
+              <div class="cta-icon">🎁</div>
+              <h3>Закажите поздравление сегодня</h3>
+              <p>Расскажите о празднике — я предложу идеи и рассчитаю стоимость бесплатно</p>
+              <a href="https://wa.me/МОЙ_НОМЕР" class="btn btn-primary btn-block" target="_blank" rel="noopener noreferrer">
+                Заказать поздравление
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,64 C360,120 720,0 1080,48 C1260,72 1380,96 1440,80 L1440,120 L0,120 Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo">Мария <span>Шеко</span></a>
+        <p>Видеопоздравления, которые дарят эмоции и остаются в памяти навсегда</p>
+      </div>
+      <div class="footer-links">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#pricing">Стоимость</a></li>
+          <li><a href="#portfolio">Примеры</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Социальные сети</h4>
+        <div class="social-icons">
+          <a href="https://wa.me/МОЙ_НОМЕР" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </a>
+          <a href="https://t.me/akula172004" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+          <a href="https://vk.com/akula172004" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Мария Шеко. Все права защищены.</p>
+        <p class="footer-made">Сделано с 💜 для ваших праздников</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
